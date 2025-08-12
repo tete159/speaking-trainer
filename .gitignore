@@ -1,0 +1,17 @@
+# Python / entorno
+.venv/
+__pycache__/
+*.pyc
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datos locales
+recordings/
+data/*
+
+# Pero sí quiero versionar el set de prompts:
+!data/prompts.csv
